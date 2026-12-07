@@ -226,7 +226,7 @@ function subscribePages(){
 function subscribePosts(){
   if(unsubscribePosts) unsubscribePosts();
   const q=query(postsCol(),orderBy("createdAt","desc"));
-  unsubscribePosts=onSnapshot(q,snap=>{
+  unsubscribePosts=onSnapshot(q,async snap=>{
     const base=snap.docs.map(d=>({id:d.id,...d.data()})).filter(p=>(p.page||"ಮುಖ್ಯ ಪೇಜ್")===currentPage);
     posts=await Promise.all(base.map(async p=>{
       try {
