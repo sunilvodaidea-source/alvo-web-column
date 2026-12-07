@@ -52,7 +52,7 @@ input[type=text],input[type=email]{width:100%;padding:11px;border:1px solid #e8d
 </head>
 <body>
 <header>
-  <h1>😂 ಅಲ್ವೋ..... 😂</h1>
+  <h1>ಅಲ್ವೋ.....</h1>
   <button onclick="openAdminBox()" id="adminBtn" class="admin-icon" title="Admin Login" aria-label="Admin Login">🔑</button>
 </header>
 
@@ -62,13 +62,8 @@ input[type=text],input[type=email]{width:100%;padding:11px;border:1px solid #e8d
       <img src="https://picsum.photos/600/300" alt="ಅಲ್ವೋ ಕಾಲಂ ಮುಖಪುಟ">
       <p>✨ ಅಲ್ವೋ..... ಕಾಲಂ ✨</p>
     </div>
-    <div class="page-head">
-      <h2 id="pageTitle">ಅಲ್ವೋ..... - ಮುಖ್ಯ ಪೇಜ್</h2>
-      <span>ವೆಬ್ ಕಾಲಂ ಬೈ : ........</span>
-    </div>
     <button id="addPageMain" class="btn post-btn hidden" onclick="addPage()">+ Add Page ➤</button>
   </div>
-  <p id="visitorNote" style="text-align:center;color:#888;font-size:13px;margin:10px 0">👀 Viewer: ಬರೆದದ್ದು ಓದು + ಆಡಿಯೋ ಕೇಳು + Like / Comment ❤️</p>
   <div id="status" class="status"></div>
   <div id="feed" style="margin-top:12px"></div>
 </div>
@@ -239,7 +234,6 @@ function renderPages(){
     box.appendChild(b);
   });
 
-  $("pageTitle").textContent="ಅಲ್ವೋ..... - "+currentPage;
   $("addPageMain").classList.toggle("hidden",!(isAdmin && currentPage==="ಮುಖ್ಯ ಪೇಜ್"));
 }
 
@@ -537,7 +531,6 @@ async function boot(){
       isAdmin=isConfiguredAdmin(user);
       $("status").style.display=isAdmin?"block":"none";
       $("addPageMain").classList.toggle("hidden",!(isAdmin && currentPage==="ಮುಖ್ಯ ಪೇಜ್"));
-      $("visitorNote").style.display=isAdmin?"none":"block";
       if(isAdmin){
         $("adminEmail").textContent=user.email||user.uid;
         showStatus("✅ Admin ಆಗಿ Login ಆಗಿದ್ದೀರಿ.");
