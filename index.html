@@ -17,7 +17,14 @@ header{
 header h1{font-size:22px;color:#5a3e00}
 .admin-icon{width:36px;height:36px;flex:0 0 36px;border:1px solid #5a3e00;border-radius:50%;background:#FFD700;color:#5a3e00;font-size:19px;cursor:pointer}
 .wrap{max-width:540px;margin:0 auto;padding:78px 12px 20px}
-.fixed-cover{
+fixed-cover{
+  position:sticky;
+  top:60px;
+  z-index:50;
+  background:#FFFFF0;
+  padding-bottom:8px;
+}
+
   position:sticky;
   top:60px;
   z-index:50;
@@ -31,7 +38,12 @@ header h1{font-size:22px;color:#5a3e00}
   padding-bottom:8px;
 }
 .cover{background:white;border-radius:18px;overflow:hidden;border:1px solid #eee8d5}
-.cover img{width:100%;display:block;height:170px;object-fit:cover}
+.cover img{
+  width:100%;
+  display:block;
+  height:250px;
+  object-fit:cover;
+}
 .cover p{text-align:center;padding:10px;font-weight:700;color:#5a3e00;font-size:18px;background:#FFFEF2}
 .page-head{background:#5a3e00;color:white;text-align:center;padding:10px;border-radius:14px;margin-top:10px}
 .card{background:#FFFEF8;border:1px solid #eee8d5;border-radius:16px;padding:14px;margin-bottom:12px}
